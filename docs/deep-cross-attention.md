@@ -25,11 +25,11 @@ f(x)=x_2e_1+\max(x_1,0)x.
 
 ## Lemma B.1, equation B.6
 
-At $d=1$, $w=1$ the left side is half the fourth moment of a standard normal, or $3/2$. The [printed coefficient](https://arxiv.org/pdf/2502.06785v2#page=15) gives $1$. The [two contributions on page 16](https://arxiv.org/pdf/2502.06785v2#page=16) sum to $3/2+(d-1)/2=(d+2)/2$. The corrected moment is $\|w\|^2(d+2)/2$. In `correctedGaussianMoment`, `dimensionMinusOne` is the Euclidean-space index and `weightVector` is $w$. The Gaussian moment itself is classical.
+At $d=1$, $w=1$ the left side is half the fourth moment of a standard normal, or $3/2$. The [printed coefficient](https://arxiv.org/pdf/2502.06785v2#page=15) gives $1$. The [two contributions on page 16](https://arxiv.org/pdf/2502.06785v2#page=16) sum to $3/2+(d-1)/2=(d+2)/2$. The corrected moment is $\lVert w\rVert^2(d+2)/2$. In `correctedGaussianMoment`, `dimensionMinusOne` is the Euclidean-space index and `weightVector` is $w$. The Gaussian moment itself is classical.
 
 The [Pith review of 8 August 2026](https://pith.science/paper/2502.06785) already points out this exact arithmetic error and gives the corrected coefficient. These proofs independently check the calculation.
 
 ## Appendix A.1 and equation B.9
 
 * **A.1, singular pivot.** For first columns $e_1$ and $-e_1$, the scalar pivot is $1-1=0$. `firstResidualPivotIsZero` isolates the invalid [inverse on page 11](https://arxiv.org/pdf/2502.06785v2#page=11). A [separate factorization proof](../Formal/DCAResidualClass.lean) handles the residual-class conclusion.
-* **B.9, boundary of the feasible set.** The [minimization on page 15](https://arxiv.org/pdf/2502.06785v2#page=15) restricts the radius to $\alpha\geq0$. For $B=-I$, $q=\operatorname{tr}B+\lambda_{\max}((B+B^\top)/2)<0$. Then `linearScore` is nonpositive and `bestRadius` is zero. The reduction in loss uses $\max(q,0)^2$. This boundary issue is independent of the moment coefficient.
+* **B.9, boundary of the feasible set.** The [minimization on page 15](https://arxiv.org/pdf/2502.06785v2#page=15) restricts the radius to $\alpha\geq0$. For $B=-I$, $q=\operatorname{tr}B+\lambda_{\max}((B+B^\top)/2)\lt 0$. Then `linearScore` is nonpositive and `bestRadius` is zero. The reduction in loss uses $\max(q,0)^2$. This boundary issue is independent of the moment coefficient.

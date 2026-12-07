@@ -13,7 +13,7 @@ Theorem 4.1 on page 4 and Lemma 4.1 on page 6 are different results. Likewise, T
 
 ### 1. Lemmas 4.1 and J.4 at dimension one
 
-Take $d=n=1$, moment order two, a standard normal $Z$ and $A=1-\eta Z^2$. The variance is $2\eta^2$. In the [page 6](https://arxiv.org/pdf/2511.13421v2#page=6) and [page 60](https://arxiv.org/pdf/2511.13421v2#page=60) bounds the factor $\log 1$ makes the right side zero for every finite $D$. This tests the Gaussian lemma on its face. A nondegenerate Gaussian cannot also satisfy a deterministic feature-norm bound. For a separate, bounded design uniform on $\{0,1\}$, the variance is $\eta^2/4$. The calculations are `gaussianFluctuationExceedsPrintedBound` and `boundedFluctuationIsPositive`.
+Take $d=n=1$, moment order two, a standard normal $Z$ and $A=1-\eta Z^2$. The variance is $2\eta^2$. In the [page 6](https://arxiv.org/pdf/2511.13421v2#page=6) and [page 60](https://arxiv.org/pdf/2511.13421v2#page=60) bounds the factor $\log 1$ makes the right side zero for every finite $D$. This tests the Gaussian lemma on its face. A nondegenerate Gaussian cannot also satisfy a deterministic feature-norm bound. For a separate, bounded design uniform on $\lbrace 0,1\rbrace$, the variance is $\eta^2/4$. The calculations are `gaussianFluctuationExceedsPrintedBound` and `boundedFluctuationIsPositive`.
 
 ### 2. Lemma G.2 and its dimension restriction
 
@@ -37,7 +37,7 @@ The [noise model](https://arxiv.org/pdf/2511.13421v2#page=3) and [theorems on pa
 
 ### 7. Lemma K.4, equation (40)
 
-For one row $x=1$, true and fitted coefficient one, initial coefficient zero, and zero label noise, the empirical minimum eigenvalue is one. The initial gradient has norm one. The [page 69](https://arxiv.org/pdf/2511.13421v2#page=69) radius yields $1/\sqrt2$. `initialGradientExceedsPrintedRadius` also allows $|\xi|\leq1/100$ for the scalar row. The displayed square-root factor is the issue. This witness in Lean is deterministic. A continuous-design extension follows separately by taking zero noise and features in $[0.99,1]$, for which the gradient is at least $0.99^2$ and the printed bound at most $1/(\sqrt2\,0.99)$.
+For one row $x=1$, true and fitted coefficient one, initial coefficient zero, and zero label noise, the empirical minimum eigenvalue is one. The initial gradient has norm one. The [page 69](https://arxiv.org/pdf/2511.13421v2#page=69) radius yields $1/\sqrt2$. `initialGradientExceedsPrintedRadius` also allows $|\xi|\leq1/100$ for the scalar row. The displayed square-root factor is the issue. This witness in Lean is deterministic. A continuous-design extension follows separately by taking zero noise and features in $[0.99,1]$, for which the gradient is at least $0.99^2$ and the printed bound at most $1/(\sqrt{2}\cdot 0.99)$.
 
 ### 8. Section 3 and the meaning of the iterate
 

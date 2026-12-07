@@ -12,7 +12,7 @@ At the root, the student visits branch A with probability $p$, the teacher with 
 D_{\mathrm{sequence}}(p)=D_{\mathrm{KL}}(\operatorname{Bern}(p)\Vert\operatorname{Bern}(1/2))+p D_A,\qquad D_A=\tfrac12\log(4/3).
 ```
 
-At $p=1/2$ the root credits vanish. The second-token score with respect to $p$ also vanishes. The trajectory derivative still contains $D_A>0$, because changing $p$ changes how often branch A is visited.
+At $p=1/2$ the root credits vanish. The second-token score with respect to $p$ also vanishes. The trajectory derivative still contains $D_A\gt 0$, because changing $p$ changes how often branch A is visited.
 
 | Quantity | Lean name |
 |---|---|
