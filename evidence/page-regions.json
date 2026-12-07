@@ -1,0 +1,571 @@
+{
+  "dpi": 144,
+  "page_numbering": "one-based",
+  "coordinates": "PDF points from the top left",
+  "papers": [
+    {
+      "id": "deep-cross-attention",
+      "title": "DeepCrossAttention: Supercharging Transformer Residual Connections",
+      "arxiv": "2502.06785v2",
+      "url": "https://arxiv.org/pdf/2502.06785v2",
+      "pdf_sha256": "594c5b5b017724dd1b0f5969f50a99ec0ca628890591c96fd9d6d1abde23d240",
+      "bytes": 824921,
+      "pages": 23
+    },
+    {
+      "id": "anytime-pretraining",
+      "title": "Anytime Pretraining: Horizon-Free Learning-Rate Schedules with Weight Averaging",
+      "arxiv": "2602.03702v2",
+      "url": "https://arxiv.org/pdf/2602.03702v2",
+      "pdf_sha256": "0e29a63a6e7164aaa810da12b99b58aa694c89b0fb04cf41677fed510167e9a6",
+      "bytes": 720266,
+      "pages": 32
+    },
+    {
+      "id": "reopold",
+      "title": "Scaling Reasoning Efficiently via Relaxed On-Policy Distillation",
+      "arxiv": "2603.11137v2",
+      "url": "https://arxiv.org/pdf/2603.11137v2",
+      "pdf_sha256": "62cfabf1f7a308171bc0d6bfcc4083398b24d4c3c3f9bca70cd0ac970e1a2f9e",
+      "bytes": 1412197,
+      "pages": 29
+    },
+    {
+      "id": "on-policy-delta-distillation",
+      "title": "On-Policy Delta Distillation",
+      "arxiv": "2607.15161v1",
+      "url": "https://arxiv.org/pdf/2607.15161v1",
+      "pdf_sha256": "2e6f0403ccb2bd373781bfa258358e10bc965a0d8f0e50329dc2cdcb12208b30",
+      "bytes": 4033567,
+      "pages": 19
+    },
+    {
+      "id": "completep",
+      "title": "Don't be lazy: CompleteP enables compute-efficient deep transformers",
+      "arxiv": "2505.01618v4",
+      "url": "https://arxiv.org/pdf/2505.01618v4",
+      "pdf_sha256": "01f3056b646b3a83f4aa49b74de448bf01d90619edb9ebdbe4892b5e9a7e361d",
+      "bytes": 1574069,
+      "pages": 27
+    },
+    {
+      "id": "multi-epoch-sgd",
+      "title": "Larger Datasets Can Be Repeated More: A Theoretical Analysis of Multi-Epoch Scaling in Linear Regression",
+      "arxiv": "2511.13421v2",
+      "url": "https://arxiv.org/pdf/2511.13421v2",
+      "pdf_sha256": "3eaf6debd66c8658d41aae27310d4d7304ac638abd692ad3e2fce4ee42c2ada4",
+      "bytes": 1071173,
+      "pages": 71
+    }
+  ],
+  "regions": [
+    {
+      "id": "deep-cross-attention-04-gate",
+      "paper": "deep-cross-attention",
+      "page": 4,
+      "url": "https://arxiv.org/pdf/2502.06785v2#page=4",
+      "box_points": [
+        52,
+        179,
+        300,
+        247
+      ],
+      "rgb_sha256": "083ee0979a9e1b9601048a852a1db95ab67af3dce15865b77d90a8de170f6579",
+      "original_png_sha256": "c36651101cc3c7c65bae3236befea5d5691a8f2f7fbce380dfacab8ca278afe8"
+    },
+    {
+      "id": "deep-cross-attention-05-inclusion",
+      "paper": "deep-cross-attention",
+      "page": 5,
+      "url": "https://arxiv.org/pdf/2502.06785v2#page=5",
+      "box_points": [
+        51,
+        469,
+        303,
+        607
+      ],
+      "rgb_sha256": "5b98536b94dd7972d46f4e6b9415112f077f7a0fbcacfb339e0c548a0a0b309a",
+      "original_png_sha256": "5797535283295c242fac89f24ebfec4931378d9d9a5243e224a1f71d6e1161ef"
+    },
+    {
+      "id": "deep-cross-attention-13-induction",
+      "paper": "deep-cross-attention",
+      "page": 13,
+      "url": "https://arxiv.org/pdf/2502.06785v2#page=13",
+      "box_points": [
+        52,
+        325,
+        558,
+        372
+      ],
+      "rgb_sha256": "9cdd508e01db3bbf8809a337740f79659f4817e559f463592174a800e9f4a937",
+      "original_png_sha256": "b4be060d70f4faf12f5a4e6c88a36e13048211c5d2eb6262fd43e7e8870933f7"
+    },
+    {
+      "id": "deep-cross-attention-11-pivot",
+      "paper": "deep-cross-attention",
+      "page": 11,
+      "url": "https://arxiv.org/pdf/2502.06785v2#page=11",
+      "box_points": [
+        121,
+        523,
+        552,
+        544
+      ],
+      "rgb_sha256": "769013f1db7077d8151f879ec6210cdc598b7e4a569a28f1016a846ab46669fe",
+      "original_png_sha256": "959549bd2210c47abdb326948ee8a9fa373b3ca6e6b5dc54de2f359f01890569"
+    },
+    {
+      "id": "deep-cross-attention-15-moment",
+      "paper": "deep-cross-attention",
+      "page": 15,
+      "url": "https://arxiv.org/pdf/2502.06785v2#page=15",
+      "box_points": [
+        52,
+        66,
+        552,
+        111
+      ],
+      "rgb_sha256": "9053d7d017867b5cc677d0f531f82bd2f414ca61770ff89fd8dbc2870097a9cd",
+      "original_png_sha256": "49d9940b7f4c633a3db43ea71b9269679755a9c9c56e1dc29b4bc28ee440b130"
+    },
+    {
+      "id": "deep-cross-attention-16-sum",
+      "paper": "deep-cross-attention",
+      "page": 16,
+      "url": "https://arxiv.org/pdf/2502.06785v2#page=16",
+      "box_points": [
+        52,
+        338,
+        555,
+        476
+      ],
+      "rgb_sha256": "02f100d21dbf12e6068190670c89d13d37da4425f6cef2ed173ee0ccd7cd76b3",
+      "original_png_sha256": "18938fe54574f167ba2082ea673ae81287218be598c846fe9ca171b4c1593be3"
+    },
+    {
+      "id": "deep-cross-attention-15-minimum",
+      "paper": "deep-cross-attention",
+      "page": 15,
+      "url": "https://arxiv.org/pdf/2502.06785v2#page=15",
+      "box_points": [
+        52,
+        268,
+        553,
+        330
+      ],
+      "rgb_sha256": "62194ee22c249edf7ef96a11397aae370aa35ca0883c0512488e7fa4deb17154",
+      "original_png_sha256": "d6c53dbd44f933523a78c71323d06695b1cacbb831b4d12c5d80d48246b5f479"
+    },
+    {
+      "id": "anytime-pretraining-07-theorem",
+      "paper": "anytime-pretraining",
+      "page": 7,
+      "url": "https://arxiv.org/pdf/2602.03702v2#page=7",
+      "box_points": [
+        64,
+        151,
+        553,
+        234
+      ],
+      "rgb_sha256": "559b1a04809071fe52d0ffdcde341e13690dd171a27c5d7667efe4257aa2f67b",
+      "original_png_sha256": "7241a55f143b546cb69eb2f58eaf556a8d4cd29baf4bec4129027a14499e246a"
+    },
+    {
+      "id": "anytime-pretraining-23-bias-cutoff",
+      "paper": "anytime-pretraining",
+      "page": 23,
+      "url": "https://arxiv.org/pdf/2602.03702v2#page=23",
+      "box_points": [
+        65,
+        72,
+        550,
+        136
+      ],
+      "rgb_sha256": "af92a79a3f0d451cb1b3654e121650d7230933c6f5cfb3c799685b60fd7a5c2b",
+      "original_png_sha256": "6ca18366e365314ebce761ea68e4f628dfc2eb546d85f343fa7021b9a5f96586"
+    },
+    {
+      "id": "anytime-pretraining-24-variance-cutoff",
+      "paper": "anytime-pretraining",
+      "page": 24,
+      "url": "https://arxiv.org/pdf/2602.03702v2#page=24",
+      "box_points": [
+        64,
+        640,
+        550,
+        701
+      ],
+      "rgb_sha256": "120a48b207e0bdb57133dc8b108631bb16b62bd68894a5354de818c7f22c00a0",
+      "original_png_sha256": "b6721bce41861dd93678df5df7b7e1a461a1e434d0bd6e18afa85d9ffcc3504f"
+    },
+    {
+      "id": "reopold-18-gradients",
+      "paper": "reopold",
+      "page": 18,
+      "url": "https://arxiv.org/pdf/2603.11137v2#page=18",
+      "box_points": [
+        105,
+        160,
+        509,
+        207
+      ],
+      "rgb_sha256": "0865fca378ff707e9beea9a451a6bd7e98ceff6798cbf864e31ae328e59227e2",
+      "original_png_sha256": "251c72b0d7f1862c9e6659b87d06746aa8605d54c309bc5a472a4faa1b11a436"
+    },
+    {
+      "id": "reopold-18-objective",
+      "paper": "reopold",
+      "page": 18,
+      "url": "https://arxiv.org/pdf/2603.11137v2#page=18",
+      "box_points": [
+        105,
+        226,
+        509,
+        271
+      ],
+      "rgb_sha256": "5e765f5bc5506cd38911c4116671e0f01f0c8028b39a981ba4b2549bdd5b96f8",
+      "original_png_sha256": "f0617610bafd14c0c4ad3ad3dd3836cf61d1b106019be5554c28b6efceb05ff8"
+    },
+    {
+      "id": "on-policy-delta-distillation-03-kl",
+      "paper": "on-policy-delta-distillation",
+      "page": 3,
+      "url": "https://arxiv.org/pdf/2607.15161v1#page=3",
+      "box_points": [
+        106,
+        330,
+        508,
+        356
+      ],
+      "rgb_sha256": "76f346cacb0e57742d865e381ff371441ea51ce56baa02187615943ebb65e274",
+      "original_png_sha256": "c23554545cd52b6655674f65a74f0944384425ec474d31624025b6cdd8a0ae1e"
+    },
+    {
+      "id": "on-policy-delta-distillation-03-reward",
+      "paper": "on-policy-delta-distillation",
+      "page": 3,
+      "url": "https://arxiv.org/pdf/2607.15161v1#page=3",
+      "box_points": [
+        130,
+        447,
+        508,
+        479
+      ],
+      "rgb_sha256": "1acf81b39fcf6ba125f439303174ca18c8ab394094457f878dbf32db1c1322b1",
+      "original_png_sha256": "8020c73183cc2fe2b66cc3bcf450308789d9b1baf45a0b00ccf680e11d428985"
+    },
+    {
+      "id": "on-policy-delta-distillation-03-gradient",
+      "paper": "on-policy-delta-distillation",
+      "page": 3,
+      "url": "https://arxiv.org/pdf/2607.15161v1#page=3",
+      "box_points": [
+        100,
+        574,
+        511,
+        610
+      ],
+      "rgb_sha256": "3f38301e8f683a5ad249d60863516f2032e54dfbca4358cfa9c1909702b009c2",
+      "original_png_sha256": "cc9456d6937fecf954bfbfbafa3094f1205833bb2def13563dbce8266b17eb93"
+    },
+    {
+      "id": "completep-18-recurrence",
+      "paper": "completep",
+      "page": 18,
+      "url": "https://arxiv.org/pdf/2505.01618v4#page=18",
+      "box_points": [
+        105,
+        648,
+        507,
+        723
+      ],
+      "rgb_sha256": "573fb982b8b02ef584827ba9ed741f00d88d83720b36979a398dcaa68a83b139",
+      "original_png_sha256": "170f8d6b27bdc020394f16307e28232262ef160ad97e4fe7e8f278e13b08bc7b"
+    },
+    {
+      "id": "completep-19-weighted-average",
+      "paper": "completep",
+      "page": 19,
+      "url": "https://arxiv.org/pdf/2505.01618v4#page=19",
+      "box_points": [
+        105,
+        295,
+        508,
+        357
+      ],
+      "rgb_sha256": "1075683c6297c046a198799391db2283167ba1676fb1c26fe9a977fe5ddd5616",
+      "original_png_sha256": "e4ca6789300dea226360f55e7955f85a4d37883f1542de9a7c0f0ff38cbbda79"
+    },
+    {
+      "id": "multi-epoch-sgd-03-noise",
+      "paper": "multi-epoch-sgd",
+      "page": 3,
+      "url": "https://arxiv.org/pdf/2511.13421v2#page=3",
+      "box_points": [
+        106,
+        570,
+        509,
+        593.5
+      ],
+      "rgb_sha256": "3dd3b421de89a32a8c3d1fad28c2c0b6f4ec3bfe4680957a72d91e1c52600a31",
+      "original_png_sha256": "28c42414fec602d3dd71890383611866b425de11fa032f64bc1051e61ea09115"
+    },
+    {
+      "id": "multi-epoch-sgd-03-update",
+      "paper": "multi-epoch-sgd",
+      "page": 3,
+      "url": "https://arxiv.org/pdf/2511.13421v2#page=3",
+      "box_points": [
+        104,
+        716,
+        511,
+        737
+      ],
+      "rgb_sha256": "c111a17ca3cb3994b5921492f91ca48cf0b9f476f14522be5f606152a19d8fa8",
+      "original_png_sha256": "e1e77118a0d593796919b31721f4dbb8e39b1300daba0ec9ce07277c5082bda2"
+    },
+    {
+      "id": "multi-epoch-sgd-04-assumptions",
+      "paper": "multi-epoch-sgd",
+      "page": 4,
+      "url": "https://arxiv.org/pdf/2511.13421v2#page=4",
+      "box_points": [
+        104,
+        457,
+        510,
+        584
+      ],
+      "rgb_sha256": "aff9ae8f9b611fe689f9ec255b997f3149395035448d65f4fe93856a685665c2",
+      "original_png_sha256": "8376f0f0c9d8deb623a870f298735a56448be70dd7f7f38d9015b804bfdf4e25"
+    },
+    {
+      "id": "multi-epoch-sgd-04-risk",
+      "paper": "multi-epoch-sgd",
+      "page": 4,
+      "url": "https://arxiv.org/pdf/2511.13421v2#page=4",
+      "box_points": [
+        104,
+        637,
+        510,
+        703
+      ],
+      "rgb_sha256": "a6f7a67c27cc883a9a036969656bfa8eb3ce497eae1ba0729b2f9faf4db7c198",
+      "original_png_sha256": "034d99e257f2e85e00fd345d6b712fa899b894bf61d36ba2b7925f3f371c6528"
+    },
+    {
+      "id": "multi-epoch-sgd-05-reuse",
+      "paper": "multi-epoch-sgd",
+      "page": 5,
+      "url": "https://arxiv.org/pdf/2511.13421v2#page=5",
+      "box_points": [
+        104,
+        124,
+        510,
+        190
+      ],
+      "rgb_sha256": "08aee1dbf0eeb8cb205fb2fa5a6eaf13e52e8fa41ed90f96d9d01b98e434bf27",
+      "original_png_sha256": "2e3c07bedaf5616c16b7c3455d311afd3cb33c3b508c439650cf81b083a81bfb"
+    },
+    {
+      "id": "multi-epoch-sgd-06-dimension-factor",
+      "paper": "multi-epoch-sgd",
+      "page": 6,
+      "url": "https://arxiv.org/pdf/2511.13421v2#page=6",
+      "box_points": [
+        104,
+        240,
+        510,
+        292
+      ],
+      "rgb_sha256": "9f9f6972000db61d696c3b3874445713bd3559a7235540b0e4b4b7fe6d7e9a88",
+      "original_png_sha256": "739d54754659d93daaf70d70d35ffb38d0aa31a071effb9b248c30d612c69a3a"
+    },
+    {
+      "id": "multi-epoch-sgd-60-dimension-factor",
+      "paper": "multi-epoch-sgd",
+      "page": 60,
+      "url": "https://arxiv.org/pdf/2511.13421v2#page=60",
+      "box_points": [
+        104,
+        398,
+        510,
+        481
+      ],
+      "rgb_sha256": "cbf57d6bd41e2b447b4e25ae24e6f97091d326dc4d59cba13f2e1af1d58d44e7",
+      "original_png_sha256": "9ee2e350075d27850c5ea7bf1ad736bc39a0aac8d0d2da94c4939ad7297e248f"
+    },
+    {
+      "id": "multi-epoch-sgd-23-g2-side-condition",
+      "paper": "multi-epoch-sgd",
+      "page": 23,
+      "url": "https://arxiv.org/pdf/2511.13421v2#page=23",
+      "box_points": [
+        104,
+        569,
+        512,
+        620
+      ],
+      "rgb_sha256": "bee893b7ed4f60b129be2214a87f9e320ee23eee09adbd3ee7a26ad61a440467",
+      "original_png_sha256": "b62f678d432865fcb5e997bf7ac2a622000f65ab6245525faeb532f67cc54790"
+    },
+    {
+      "id": "multi-epoch-sgd-23-g1-step-range",
+      "paper": "multi-epoch-sgd",
+      "page": 23,
+      "url": "https://arxiv.org/pdf/2511.13421v2#page=23",
+      "box_points": [
+        104,
+        320,
+        512,
+        400
+      ],
+      "rgb_sha256": "cbf3807ae9f12b3a9f16ead0fa8f49bfb7f61c1c32e3096ce0f9fb367dbc731b",
+      "original_png_sha256": "f5b31bd4a78735de90c72fcee435ed632a67ae7ac1bb8b76b029b183a9025095"
+    },
+    {
+      "id": "multi-epoch-sgd-24-g3-step",
+      "paper": "multi-epoch-sgd",
+      "page": 24,
+      "url": "https://arxiv.org/pdf/2511.13421v2#page=24",
+      "box_points": [
+        103,
+        187,
+        511,
+        231
+      ],
+      "rgb_sha256": "566286acfda50157daacc4a44695ffd38b040b3100532317a58bd0b4bd60b85b",
+      "original_png_sha256": "7650f754edb5a2297c6b352496b547e5b25ee36e46bf458be557235a964e3e23"
+    },
+    {
+      "id": "multi-epoch-sgd-39-g9-minimum",
+      "paper": "multi-epoch-sgd",
+      "page": 39,
+      "url": "https://arxiv.org/pdf/2511.13421v2#page=39",
+      "box_points": [
+        105,
+        441,
+        510,
+        502
+      ],
+      "rgb_sha256": "ab84a825b57a532cfc70ad4c89f434f7bcd8fd70d5f6f06a406239d580c962b1",
+      "original_png_sha256": "7eb314ca0f65fe770c5034a647d853062b2c54dbd7a325e260de41fa86a6aaa1"
+    },
+    {
+      "id": "multi-epoch-sgd-39-g9-derivative",
+      "paper": "multi-epoch-sgd",
+      "page": 39,
+      "url": "https://arxiv.org/pdf/2511.13421v2#page=39",
+      "box_points": [
+        105,
+        525,
+        510,
+        589
+      ],
+      "rgb_sha256": "d93bc7ed6e3a5871daed564005ef6917a02661b249e049fc505d4f361ede58a7",
+      "original_png_sha256": "ed091915fe35c98ad72468b0f04046922ce423581cb43b46953a3ff26c67bc00"
+    },
+    {
+      "id": "multi-epoch-sgd-65-k1-schedules",
+      "paper": "multi-epoch-sgd",
+      "page": 65,
+      "url": "https://arxiv.org/pdf/2511.13421v2#page=65",
+      "box_points": [
+        105,
+        373,
+        513,
+        425
+      ],
+      "rgb_sha256": "71fc44c09d68f97fe3603cc16ab185e98cf2886552e3cf3d66da768d920b7c78",
+      "original_png_sha256": "2ac9dc80e16e34a248978f4788eef6dabf1847a92d0fa60239b3e1e004b2ca98"
+    },
+    {
+      "id": "multi-epoch-sgd-65-k1-theorem",
+      "paper": "multi-epoch-sgd",
+      "page": 65,
+      "url": "https://arxiv.org/pdf/2511.13421v2#page=65",
+      "box_points": [
+        104,
+        457,
+        513,
+        521
+      ],
+      "rgb_sha256": "7b80c11a03c99e973b2f5ef3c591f85666ed846e1aa2201ab868a95a5e4c68d1",
+      "original_png_sha256": "8359b1d8d07d7e6eddbd3ec5b2f01cc060754f528905e47630a566f186a475ea"
+    },
+    {
+      "id": "multi-epoch-sgd-69-k4-radius",
+      "paper": "multi-epoch-sgd",
+      "page": 69,
+      "url": "https://arxiv.org/pdf/2511.13421v2#page=69",
+      "box_points": [
+        104,
+        83,
+        510,
+        174
+      ],
+      "rgb_sha256": "81fd9e4beb9304f3a09ce7608b75b305b9a1cd5708b20bb4397cda987a8c5088",
+      "original_png_sha256": "0e8c3633a39b58c7abffa6b91e98e23ff087e9c1fb52c8ae50add0788119bc85"
+    }
+  ],
+  "proceedings": {
+    "edition": "ICML 2025, PMLR 267",
+    "index": "https://proceedings.mlr.press/v267/heddes25a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/heddes25a/heddes25a.pdf",
+    "filename": "heddes25a.pdf",
+    "pdf_sha256": "f47be33c0d863412123e52e442c54fd2f32ea8f91b8093ddf0c8a84272c5d925",
+    "pages": 23,
+    "regions": [
+      {
+        "region": "deep-cross-attention-04-gate",
+        "page": 4,
+        "difference_box_pixels": null
+      },
+      {
+        "region": "deep-cross-attention-05-inclusion",
+        "page": 5,
+        "difference_box_pixels": null
+      },
+      {
+        "region": "deep-cross-attention-13-induction",
+        "page": 13,
+        "difference_box_pixels": null
+      },
+      {
+        "region": "deep-cross-attention-11-pivot",
+        "page": 11,
+        "difference_box_pixels": [
+          799,
+          13,
+          842,
+          31
+        ]
+      },
+      {
+        "region": "deep-cross-attention-15-moment",
+        "page": 15,
+        "difference_box_pixels": [
+          938,
+          56,
+          980,
+          74
+        ]
+      },
+      {
+        "region": "deep-cross-attention-16-sum",
+        "page": 16,
+        "difference_box_pixels": null
+      },
+      {
+        "region": "deep-cross-attention-15-minimum",
+        "page": 15,
+        "difference_box_pixels": [
+          938,
+          83,
+          980,
+          101
+        ]
+      }
+    ]
+  }
+}

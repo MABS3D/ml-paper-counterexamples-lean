@@ -1,0 +1,127 @@
+{
+  "as_of": "2026-12-07",
+  "interpretation": "Retrieved title records per cited work, with possible overlaps between lists. Close candidates were followed to primary sources. The lists are not exhaustive literature reviews.",
+  "sources": [
+    {
+      "arxiv": "2502.06785",
+      "history": "https://arxiv.org/abs/2502.06785",
+      "citation_index": "Semantic Scholar",
+      "citation_endpoint": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2502.06785/citations?fields=title,url,year,externalIds&limit=1000",
+      "retrieved_title_records": 15,
+      "openreview_forum": "https://openreview.net/forum?id=j3JBfFnGYh",
+      "openreview_status": "The forum and its public notes API required interactive challenge verification. Full reviews were unavailable.",
+      "archived_peer_review": {
+        "data": "https://huggingface.co/datasets/MajorTimberWolf/ICML25-Dataset/blob/d20e94f9c7b222e8d2af09fae1477a609bfd1dd2/data.json",
+        "scope": "3 ICML reviews and the associated rebuttal records, matched by exact paper title."
+      }
+    },
+    {
+      "arxiv": "2602.03702",
+      "history": "https://arxiv.org/abs/2602.03702",
+      "citation_index": "Semantic Scholar",
+      "citation_endpoint": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2602.03702/citations?fields=title,url,year,externalIds&limit=1000",
+      "retrieved_title_records": 14,
+      "openreview_forum": "https://openreview.net/forum?id=BahU9CxdnT",
+      "openreview_status": "The forum and its public notes API required interactive challenge verification. Full reviews were unavailable.",
+      "issue_tracker": "https://github.com/alexandrumeterez/anytime-training/issues",
+      "scope": "Public issues and pull requests in either state at the time of the check.",
+      "records": [],
+      "pith": "https://pith.science/paper/2602.03702",
+      "pith_status": "The public record indicated that no Pith review had been written."
+    },
+    {
+      "arxiv": "2603.11137",
+      "history": "https://arxiv.org/abs/2603.11137",
+      "citation_index": "Semantic Scholar",
+      "citation_endpoint": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2603.11137/citations?fields=title,url,year,externalIds&limit=1000",
+      "retrieved_title_records": 93,
+      "openreview_forum": "https://openreview.net/forum?id=NPhEUvT1jH",
+      "openreview_status": "The forum and its public notes API required interactive challenge verification. Full reviews were unavailable.",
+      "pith": "https://pith.science/paper/2603.11137",
+      "pith_status": "The public record indicated that no Pith review had been written."
+    },
+    {
+      "arxiv": "2511.13421",
+      "history": "https://arxiv.org/abs/2511.13421",
+      "citation_index": "OpenAlex",
+      "citation_endpoint": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2511.13421",
+      "retrieved_title_records": 23,
+      "openreview_forum": "https://openreview.net/forum?id=0CXjpAxHUE",
+      "openreview_status": "The forum and its public notes API required interactive challenge verification. Full reviews were unavailable.",
+      "archived_peer_review": {
+        "data": "https://huggingface.co/datasets/anoyresearcher/prism_paper_data/blob/948751aeec7c8978cbebb4c6ae48fb6dc4a58af2/ICLR_2026.zip",
+        "scope": "4 ICLR official review texts and the meta-review in ICLR_2026/json/0CXjpAxHUE.json.",
+        "review_ids": [
+          "O7JXCqHYeE",
+          "SzJw0akHp1",
+          "xIVqKegPGT",
+          "DwPuDWrQK4"
+        ]
+      }
+    },
+    {
+      "arxiv": "2505.01618",
+      "history": "https://arxiv.org/abs/2505.01618",
+      "citation_index": "Semantic Scholar",
+      "citation_endpoint": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2505.01618/citations?fields=title,url,year,externalIds&limit=1000",
+      "retrieved_title_records": 97,
+      "openreview_forum": "https://openreview.net/forum?id=lMU2kaMANl",
+      "openreview_status": "The forum and its public notes API required interactive challenge verification. Full reviews were unavailable.",
+      "issue_tracker": "https://github.com/EleutherAI/nanoGPT-mup/issues",
+      "scope": "Public issues and pull requests in either state at the time of the check.",
+      "records": [
+        {
+          "title": "[QST] Clarification on `mup_width_multiplier`, `base width`, and `init_std` Values",
+          "url": "https://github.com/EleutherAI/nanoGPT-mup/issues/8"
+        },
+        {
+          "title": "Inference time without output multiplier?",
+          "url": "https://github.com/EleutherAI/nanoGPT-mup/issues/7"
+        },
+        {
+          "title": "add flush_every config option for csv",
+          "url": "https://github.com/EleutherAI/nanoGPT-mup/pull/6"
+        },
+        {
+          "title": "`.flush()` on every file operation is wasteful",
+          "url": "https://github.com/EleutherAI/nanoGPT-mup/issues/5"
+        },
+        {
+          "title": "Update README.md for supar",
+          "url": "https://github.com/EleutherAI/nanoGPT-mup/pull/4"
+        },
+        {
+          "title": "add main correctness plots to readme",
+          "url": "https://github.com/EleutherAI/nanoGPT-mup/pull/3"
+        },
+        {
+          "title": "Code for mup guide blog",
+          "url": "https://github.com/EleutherAI/nanoGPT-mup/pull/2"
+        },
+        {
+          "title": "Add OpenWebText and Organize",
+          "url": "https://github.com/EleutherAI/nanoGPT-mup/pull/1"
+        }
+      ],
+      "archived_peer_review": {
+        "data": "https://huggingface.co/datasets/djroytburg/NeurIPS-2023-2025/blob/6ddf7468c69eb82995df5b8468fa367be438e3cf/data/2025.jsonl",
+        "scope": "4 NeurIPS official review texts, matched by forum ID."
+      }
+    },
+    {
+      "arxiv": "2607.15161",
+      "history": "https://arxiv.org/abs/2607.15161",
+      "citation_index": "Semantic Scholar",
+      "citation_endpoint": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2607.15161/citations?fields=title,url,year,externalIds&limit=1000",
+      "retrieved_title_records": 19,
+      "issue_tracker": "https://github.com/naver-ai/opd2/issues",
+      "scope": "Public issues and pull requests in either state at the time of the check.",
+      "records": [
+        {
+          "title": "Release OPD² checkpoints on Hugging Face",
+          "url": "https://github.com/naver-ai/opd2/issues/1"
+        }
+      ]
+    }
+  ]
+}

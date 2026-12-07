@@ -1,0 +1,12 @@
+Gate verification on 7 December 2026
+
+Lean (version 4.32.2, x86_64-unknown-linux-gnu, commit f3b06c705e6c85f5314019d5d3baab0fec5b580c, Release)
+Verified 9 pinned dependency commits
+Build completed successfully (3862 jobs).
+Verified PaperCounterexamples.Page4GateAudit.matrixRead_component with axioms [propext, Classical.choice, Quot.sound]
+Verified PaperCounterexamples.Page4GateAudit.matrixRead_eq_grn3 with axioms [propext, Classical.choice, Quot.sound]
+Verified PaperCounterexamples.Page4GateAudit.oneLayer_eq_literal with axioms [propext, Classical.choice, Quot.sound]
+Verified PaperCounterexamples.Page4GateAudit.page4CannotRealizeWitness with axioms [propext, Classical.choice, Quot.sound]
+Verified PaperCounterexamples.Page4GateAudit.rectangularExample with axioms [propext, Classical.choice, Quot.sound]
+Verified PaperCounterexamples.Page4GateAudit.figure3OrderCanChangeOutput with axioms [propext, Classical.choice, Quot.sound]
+Checked 2147 local declarations. Annotated namespace contains 42 theorem declarations. Transitive axioms [Quot.sound, Classical.choice, propext].

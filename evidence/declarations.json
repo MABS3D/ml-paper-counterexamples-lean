@@ -1,0 +1,152 @@
+{
+  "lean": "4.32.2",
+  "encoding": "SHA-256 of UTF-8 of Lean reprStr after erasing bound display names and metadata",
+  "declarations": [
+    {
+      "name": "Recurrent.DCA.V3.stated_inclusion_false",
+      "in_original_audit": true,
+      "type_sha256": "dc2aa11b933c46f39ead479d0fe6dfa0ba6ec651f64f268db443a729888df057"
+    },
+    {
+      "name": "Recurrent.DCA.published_B6_counterexample",
+      "in_original_audit": true,
+      "type_sha256": "4f348c0979599fb09dfdd686df84e3115a07207bca513ad21d9a82c247dc24b2"
+    },
+    {
+      "name": "Recurrent.DCA.corrected_B6",
+      "in_original_audit": true,
+      "type_sha256": "63104dce97e16ddd35a243e3733ed88f9b708793839d4b48fdfea6442504f7f1"
+    },
+    {
+      "name": "Recurrent.DCA.rayRisk_minimal",
+      "in_original_audit": true,
+      "type_sha256": "516882d06545a01d33f27015c13096d2941f4c1ec79c6239f795ac4b0927fdfd"
+    },
+    {
+      "name": "Recurrent.DCA.appendix_A1_zero_pivot",
+      "in_original_audit": true,
+      "type_sha256": "4a415e8d0be58a031a0f5e7a0ebf8d58338bb84a7a6e0096a7b48195eb036ad1"
+    },
+    {
+      "name": "Recurrent.Anytime.Gaussian.rank_two_gaussian_counterexample",
+      "in_original_audit": true,
+      "type_sha256": "159964497c81411fdd8f3226cce71db4494f35a0bb3f6b2e6d8ef01e1c96029b"
+    },
+    {
+      "name": "Recurrent.Reopold.variable_length_derivative",
+      "in_original_audit": true,
+      "type_sha256": "01b8de0ffb2aecbba7addeb5f69fe01555b0c478e90069ac520f697cd8ffcaa7"
+    },
+    {
+      "name": "Recurrent.DeltaDistill.Theory.tree_derivative",
+      "in_original_audit": true,
+      "type_sha256": "c0a2469290261d550f664678d5103c5d2610d35459594524c7b76d2354cf87df"
+    },
+    {
+      "name": "Recurrent.DeltaDistill.Theory.conditionalExample_pos",
+      "in_original_audit": true,
+      "type_sha256": "9471b1bba695d3a1b750ca2eb8240fd35790d6b4eb68505fb4911b45c273c498"
+    },
+    {
+      "name": "Recurrent.CompleteP.weighted_cancellation",
+      "in_original_audit": true,
+      "type_sha256": "a2c0a5b874a14d10daa84f37d27c98511eddc2a697debc498970167fa4de720c"
+    },
+    {
+      "name": "Recurrent.CompleteP.Width.relu_closed",
+      "in_original_audit": true,
+      "type_sha256": "ca43bfb2216772b53da76e3dcb768db52617acc8c1bf7e7464cc4228704ea096"
+    },
+    {
+      "name": "Recurrent.MultiEpoch.printed_J4_gaussian",
+      "in_original_audit": true,
+      "type_sha256": "1ed3d3bf64353904be037a33dd66b2d8c744634ab2b36f4746a7f9c3e76ac60c"
+    },
+    {
+      "name": "Recurrent.MultiEpoch.printed_J4_bounded",
+      "in_original_audit": true,
+      "type_sha256": "604354ff9d93ccfd4e846774a579457a5562642b1e9e8c0921eca09b07b911b2"
+    },
+    {
+      "name": "Recurrent.MultiEpoch.bounded_gap_two",
+      "in_original_audit": true,
+      "type_sha256": "850b1ac4ba3f0463e985d432474e7eb8f984f62d9fa9b9ca24946ab924060161"
+    },
+    {
+      "name": "Recurrent.MultiEpoch.bounded_strict_gap",
+      "in_original_audit": true,
+      "type_sha256": "969888bbc59f96ea9880bcac81f0a90861c1096aabdf9c7c7f3800bb91666959"
+    },
+    {
+      "name": "Recurrent.MultiEpoch.bern_bias_not_G3",
+      "in_original_audit": true,
+      "type_sha256": "b4ad80b93bba2ad4b948d9c9b82ef62bfaa8fc003a1cb079959e9cc2980fd580"
+    },
+    {
+      "name": "Recurrent.MultiEpoch.printed_G9",
+      "in_original_audit": true,
+      "type_sha256": "16f089c81aa1a55761c60f07654998c6faf00257183b1ad46c6f466e249c8228"
+    },
+    {
+      "name": "Recurrent.MultiEpoch.noise_free_false_low_risk",
+      "in_original_audit": true,
+      "type_sha256": "54d7ce86319a9d86606e8903d7b0c965e5e226ef12505d062939235f2e3e7dcb"
+    },
+    {
+      "name": "Recurrent.MultiEpoch.noise_free_false_low_reuse",
+      "in_original_audit": true,
+      "type_sha256": "1ffa8f4795a46b1f70e486e5f2603e7729cb9e76c559ef3d4d0e3cb2c4f6801a"
+    },
+    {
+      "name": "Recurrent.MultiEpoch.no_uniform_polynomial_lower",
+      "in_original_audit": true,
+      "type_sha256": "e3dd6f39e7884f47f60974a75fd2a10d49de03435f2bbfdaa72843b5b1217c9b"
+    },
+    {
+      "name": "Recurrent.MultiEpoch.printed_K4",
+      "in_original_audit": true,
+      "type_sha256": "2d34dc2b644af3696d0b76f53e54e44ab6365eef5bd35ca37d484df0ef13d8c7"
+    },
+    {
+      "name": "Recurrent.DCA.V3.published_v3_counterexample",
+      "in_original_audit": false,
+      "type_sha256": "56fd7f7efa93dc0fac43f77edb694829862ea76d94c81627ad1a682de9d56afc"
+    },
+    {
+      "name": "Recurrent.DCA.V3.target",
+      "in_original_audit": false,
+      "type_sha256": "4564f7140177fcac7c1c7557444beb69c30df3cd3ad9208bcbe466010ebd01c8",
+      "body_sha256": "c8192a7cb7d8c2abe79863586e3754ddc4bb87158b483d3a4e31656e8153a8c0"
+    },
+    {
+      "name": "Recurrent.DCA.V3.literal",
+      "in_original_audit": false,
+      "type_sha256": "f36521dba523c382b902a9be0d1ee8ff242c2a6c15aebcfe82a0fc688d853318",
+      "body_sha256": "fbe81f35ee8e38564652bd7a29fb1c123e694b9b5e8b5ff55b44bf49b20b9e63"
+    },
+    {
+      "name": "Recurrent.Anytime.Gaussian.rankTwoSignal",
+      "in_original_audit": false,
+      "type_sha256": "8f5fec73d35a74811b4ea19a7c7d1806208ce82297aaacf68fc2a7c679a4fb0e",
+      "body_sha256": "ca68c662ea59a73d5cec51c3b7b8df5eb5c6e8acb089da9ab5a520f42e682c17"
+    },
+    {
+      "name": "Recurrent.Reopold.sequenceObjective",
+      "in_original_audit": false,
+      "type_sha256": "509ab6568b75fd26178e6a222ed7c26c1d5c15cfdc21c226ebd2d8bacefa32f4",
+      "body_sha256": "16590b91fc74fd6c120681d6c59997518692e0e393d57b8fe810ad30bda2a88c"
+    },
+    {
+      "name": "Recurrent.DeltaDistill.Theory.bernRoot",
+      "in_original_audit": false,
+      "type_sha256": "509ab6568b75fd26178e6a222ed7c26c1d5c15cfdc21c226ebd2d8bacefa32f4",
+      "body_sha256": "6351e2632bbb4cf974b79a407dfd243ea564797ca6b67610a38bc478a7cd9303"
+    },
+    {
+      "name": "Recurrent.DeltaDistill.Theory.treeKL",
+      "in_original_audit": false,
+      "type_sha256": "f11e5d06910192b7c9f41cbada88aca8d365c2fb3572cc3d6c8322fe14e47572",
+      "body_sha256": "e95ab8354fabaa2e6ee65056e3c1c61fdd78513c50f4ca3a5f5696ba3eab3aae"
+    }
+  ]
+}

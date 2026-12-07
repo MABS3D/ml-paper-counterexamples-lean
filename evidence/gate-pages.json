@@ -1,0 +1,61 @@
+{
+  "dpi": 144,
+  "coordinates": "PDF points from the top left",
+  "regions": [
+    {
+      "id": "figure-3",
+      "page": 3,
+      "box_points": [
+        310,
+        202,
+        540,
+        374
+      ],
+      "rgb_sha256": "2a43ba0ba024807d97f784ccd6a2a262ba121b122e94faa307f564a3af8f162a"
+    },
+    {
+      "id": "gate-equation",
+      "page": 4,
+      "box_points": [
+        51,
+        193,
+        298,
+        229
+      ],
+      "rgb_sha256": "b3121699ddf9dfef0a0690def45e4ca12d98fd057e78374fa0133d330f955be9"
+    },
+    {
+      "id": "theorem-4-1-fifth-inclusion",
+      "page": 5,
+      "box_points": [
+        53,
+        570,
+        294,
+        602
+      ],
+      "rgb_sha256": "1057200571d643d9d9df9fc5bd66c060f00794ce870ba4f4495f8efd5811255a"
+    },
+    {
+      "id": "stack-order-and-input",
+      "page": 3,
+      "box_points": [
+        53,
+        594,
+        295,
+        691
+      ],
+      "rgb_sha256": "9af0a2b4d1e949bd1c9ee7511fa1ea7c278378f8f23759f0eb26f4f11a32ad06"
+    },
+    {
+      "id": "trainable-query-and-relu",
+      "page": 4,
+      "box_points": [
+        53,
+        246,
+        294,
+        310
+      ],
+      "rgb_sha256": "3f3572af18bb4233be7a52a44fd65570623fb4811ef2f1f3584b8d9bc36ae4bd"
+    }
+  ]
+}

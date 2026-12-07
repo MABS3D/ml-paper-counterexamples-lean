@@ -1,0 +1,1085 @@
+{
+  "as_of": "2026-12-07",
+  "groups": [
+    {
+      "cited_work": "2502.06785",
+      "index": "Semantic Scholar",
+      "titles": [
+        {
+          "title": "Depth Memory",
+          "url": "https://arxiv.org/abs/2610.18809"
+        },
+        {
+          "title": "The Birkhoff Geometry of Manifold-Constrained Hyper-Connections: Two Channels, Vertex Viscosity, and Sinkhorn as a Retraction",
+          "url": "https://arxiv.org/abs/2610.06653"
+        },
+        {
+          "title": "LSTM-UT and Bounded Gated Memory for Looped Transformers",
+          "url": "https://arxiv.org/abs/2609.19521"
+        },
+        {
+          "title": "NCP-ArchPreview Technical Report: Moving towards Latent Space Language Models through Next Concept Prediction",
+          "url": "https://arxiv.org/abs/2609.10715"
+        },
+        {
+          "title": "Adaptive Depth Aggregation in Graph Transformers for Long-Range Graph Reasoning",
+          "url": "https://arxiv.org/abs/2611.08500"
+        },
+        {
+          "title": "WhiteMatter: All-to-All Cross-Layer Connections via KV Source Mixing",
+          "url": "https://arxiv.org/abs/2608.18486"
+        },
+        {
+          "title": "Beyond Residual Connections: Manifold-Constrained Hyper-Connections for Robust Speaker Representation Learning",
+          "url": "https://arxiv.org/abs/2608.05549"
+        },
+        {
+          "title": "Beyond the Attention Stability Boundary: Agentic Self-Synthesizing Reasoning Protocols",
+          "url": "https://arxiv.org/abs/2604.24512"
+        },
+        {
+          "title": "Hyperloop Transformers",
+          "url": "https://arxiv.org/abs/2604.21254"
+        },
+        {
+          "title": "Gradient Boosting within a Single Attention Layer",
+          "url": "https://arxiv.org/abs/2604.03190"
+        },
+        {
+          "title": "From detection to explanation: Understanding and interpreting anomalous code-based transactions on blockchains",
+          "url": "https://doi.org/10.1016/j.eswa.2026.132403"
+        },
+        {
+          "title": "Residual Stream Duality in Modern Transformer Architectures",
+          "url": "https://arxiv.org/abs/2603.16039"
+        },
+        {
+          "title": "Enhanced U-Net for Car Segmentation with Residual Attention and Adaptive Feature Fusion",
+          "url": "https://doi.org/10.1109/ICICIP67436.2026.11417622"
+        },
+        {
+          "title": "mHC: Manifold-Constrained Hyper-Connections",
+          "url": "https://arxiv.org/abs/2512.24880"
+        },
+        {
+          "title": "WhiteMatter: All-to-All Cross-Layer Connections via KV Mixing",
+          "url": "https://doi.org/10.48550/arXiv.2608.18486"
+        }
+      ]
+    },
+    {
+      "cited_work": "2602.03702",
+      "index": "Semantic Scholar",
+      "titles": [
+        {
+          "title": "SwaFlow: A Fully Open Suite for Studying Riemannian Flow Language Models Across Training and Scale",
+          "url": "https://arxiv.org/abs/2611.38244"
+        },
+        {
+          "title": "Settling the Burn-in Gap: Sharp Risk Bounds for Tail-Averaged SGD in Linear Regression",
+          "url": "https://arxiv.org/abs/2611.13383"
+        },
+        {
+          "title": "Your LR Schedule May Not Be Principled: Effective Learning Rate Scheduling in Weight-Normalized Training",
+          "url": "https://arxiv.org/abs/2610.40362"
+        },
+        {
+          "title": "The Cost of an Unknown Horizon for the Last Iterate of Clipped SGD under Heavy-Tailed Noise",
+          "url": "https://arxiv.org/abs/2610.33381"
+        },
+        {
+          "title": "Asymptotic Risk of Learning-Rate Schedules for Least-Squares Regression with Discretely Distributed Features",
+          "url": "https://arxiv.org/abs/2610.16518"
+        },
+        {
+          "title": "A Solvable Model of Adaptive Learning Rate Rescaling: Acceleration, Stability & Scaling",
+          "url": "https://arxiv.org/abs/2610.06701"
+        },
+        {
+          "title": "QAM: Quadratic-Accurate Checkpoint Merging via Sequential Consistency",
+          "url": "https://arxiv.org/abs/2609.35168"
+        },
+        {
+          "title": "Terminal Shrinkage Averaging Reveals a Schedule-Estimator Interaction in LLM Pretraining",
+          "url": "https://arxiv.org/abs/2609.25482"
+        },
+        {
+          "title": "Evaluating Tiny Recursive Models Across Training for Code Generation",
+          "url": "https://arxiv.org/abs/2608.29376"
+        },
+        {
+          "title": "Curvature-Conditioned Multiscale Momentum with Sphere Constraints for LLM Pretraining",
+          "url": "https://arxiv.org/abs/2608.28442"
+        },
+        {
+          "title": "A Defense of the Quadratic Model",
+          "url": "https://arxiv.org/abs/2607.21716"
+        },
+        {
+          "title": "WSqD: A Horizon-Free Learning Rate Schedule for Large Model Training",
+          "url": "https://arxiv.org/abs/2607.10959"
+        },
+        {
+          "title": "Statistical Properties of Training & Generalization",
+          "url": "https://arxiv.org/abs/2606.20299"
+        },
+        {
+          "title": "Anytime Training with Schedule-Free Spectral Optimization",
+          "url": "https://arxiv.org/abs/2605.23061"
+        }
+      ]
+    },
+    {
+      "cited_work": "2603.11137",
+      "index": "Semantic Scholar",
+      "titles": [
+        {
+          "title": "Student Decisions Also Matter in On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2612.01081"
+        },
+        {
+          "title": "When Students Fail to Learn from Teachers: Learning Dynamics of On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2611.27125"
+        },
+        {
+          "title": "Distillation with Errors: Sparse Unbiased Backpropagation for Knowledge Distillation",
+          "url": "https://arxiv.org/abs/2611.27131"
+        },
+        {
+          "title": "Unpacking the Compute Efficiency of Strong-to-Weak OPD against GRPO",
+          "url": "https://arxiv.org/abs/2611.08453"
+        },
+        {
+          "title": "OC-OPD: Observation-coordinated Supervision for On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2611.01965"
+        },
+        {
+          "title": "Proposing Better Rollouts for On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2610.36477"
+        },
+        {
+          "title": "ScienceRSI: Recursive Scientific Self-Improvement",
+          "url": "https://doi.org/10.64898/2026.10.20.760442"
+        },
+        {
+          "title": "Adaptive Pullback: Reweighting Supervision at Penalty Jumps in On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2610.28194"
+        },
+        {
+          "title": "Rethinking Offline On-Policy Distillation: From Scalar Advantages to Distributional Supervision",
+          "url": "https://arxiv.org/abs/2611.18648"
+        },
+        {
+          "title": "Information-Gain Calibrated On-Policy Distillation for Deep Search Agents",
+          "url": "https://arxiv.org/abs/2610.20664"
+        },
+        {
+          "title": "VC-OPD: Visual Counterfactual On-Policy Distillation for Grounded Vision-Language Reasoning",
+          "url": "https://arxiv.org/abs/2610.14939"
+        },
+        {
+          "title": "Reward-Aligned Distillation",
+          "url": "https://arxiv.org/abs/2610.14572"
+        },
+        {
+          "title": "State-OPD: State-Grounded On-Policy Distillation for Multi-Turn Agents",
+          "url": "https://arxiv.org/abs/2610.13238"
+        },
+        {
+          "title": "Branching On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2610.13481"
+        },
+        {
+          "title": "MetaOPD: Meta-Learned Token Weighting for On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2610.11989"
+        },
+        {
+          "title": "DIAL-OPD: Learning More from Fewer Tokens in On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2610.11659"
+        },
+        {
+          "title": "Flash-OPD: Fast On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2610.06105"
+        },
+        {
+          "title": "Learning What to Distill: Bilevel Top-K Token Selection for Self-Distillation in Large Language Models",
+          "url": "https://arxiv.org/abs/2610.07247"
+        },
+        {
+          "title": "Outcome-Guided On-Policy Self-Distillation",
+          "url": "https://arxiv.org/abs/2610.05070"
+        },
+        {
+          "title": "MMVistaReason: Toward Open-Data and Post-Training Recipes for Multimodal Reasoning",
+          "url": "https://arxiv.org/abs/2610.01352"
+        },
+        {
+          "title": "Token Utility for On-Policy Distillation via Local Trust-Region Optimization",
+          "url": "https://arxiv.org/abs/2610.18883"
+        },
+        {
+          "title": "Beyond Prompt Count: How Data Shapes Transfer in On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2609.37377"
+        },
+        {
+          "title": "Dr. OPD: Learning What to Follow for Optimal On-Policy Distillation of Large Language Models",
+          "url": "https://arxiv.org/abs/2609.38025"
+        },
+        {
+          "title": "Dense Is Not Enough: Hierarchical Supervision Allocation for Long-Horizon On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2609.33409"
+        },
+        {
+          "title": "Teach Yourself Where to Look: On-Policy Attention Self-Distillation for Reasoning",
+          "url": "https://arxiv.org/abs/2609.33200"
+        },
+        {
+          "title": "Scaling Properties of Same-Family On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2609.32722"
+        },
+        {
+          "title": "SAVOR: Score Once, Learn Deeper in On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2609.24141"
+        },
+        {
+          "title": "Beyond Token-Local Imitation: Reward-Compatible Temporal Credit Assignment for On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2609.16937"
+        },
+        {
+          "title": "Who Teaches Which Token? Verifier-Gated Multi-Expert On-Policy Distillation for Scientific Reasoning",
+          "url": "https://arxiv.org/abs/2609.15404"
+        },
+        {
+          "title": "Lightning Weave: Improving the Accuracy-Efficiency Frontier of Reasoning Models through Capability Composition",
+          "url": "https://arxiv.org/abs/2609.14708"
+        },
+        {
+          "title": "Eliciting Weak-to-Strong Generalization with On-Policy Reverse Distillation",
+          "url": "https://arxiv.org/abs/2609.08798"
+        },
+        {
+          "title": "What Matters in On-Policy Distillation? A Perspective on Data Efficiency and Data Selection",
+          "url": "https://arxiv.org/abs/2609.05198"
+        },
+        {
+          "title": "RISE: Recursive Improvement via Self-Extrapolating Policy Distillation",
+          "url": "https://arxiv.org/abs/2609.05295"
+        },
+        {
+          "title": "Rethinking On-Policy Distillation of Large Language Models II: One Training Example",
+          "url": "https://arxiv.org/abs/2609.04172"
+        },
+        {
+          "title": "Verify Before You Distill: Prompt-Level Teacher Gating for On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2609.02998"
+        },
+        {
+          "title": "Influence-Directed Distillation: Solving the Diversity Bottleneck in Sampled-Token On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2608.29846"
+        },
+        {
+          "title": "Recovering General Capabilities via Uncertainty-Calibrated Multi-Teacher On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2608.26735"
+        },
+        {
+          "title": "A Token-Level Analysis of Sampled-Token Reverse-KL On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2608.25643"
+        },
+        {
+          "title": "DualOPSD: Closing the Feedback Loop in On-Policy Self-Distillation",
+          "url": "https://arxiv.org/abs/2608.26019"
+        },
+        {
+          "title": "CROP: Task Relevance via Counterfactuals for Selective On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2608.13387"
+        },
+        {
+          "title": "Towards Understanding On-Policy Distillation through the Lens of Test-Time Scaling",
+          "url": "https://arxiv.org/abs/2608.11829"
+        },
+        {
+          "title": "ADOPD: Reference-Privileged On-Policy Distillation for MLLM-Based Industrial Anomaly Detection",
+          "url": "https://arxiv.org/abs/2608.09789"
+        },
+        {
+          "title": "Mismatch Matters: On-Policy Distillation Beyond Token Agreement",
+          "url": "https://arxiv.org/abs/2608.09836"
+        },
+        {
+          "title": "Simple-OPD: Demystifying Warm-up for On-policy Distillation",
+          "url": "https://arxiv.org/abs/2608.06802"
+        },
+        {
+          "title": "DAPD: Dual-Anchored Policy Distillation",
+          "url": "https://arxiv.org/abs/2608.01735"
+        },
+        {
+          "title": "Distill Where You Fail: Recovering Learning Signals of Negative RL-Groups from Adaptive Teacher Guidance",
+          "url": "https://arxiv.org/abs/2608.00782"
+        },
+        {
+          "title": "SAF-OPD: Stable Advantage Fusion for On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2607.29209"
+        },
+        {
+          "title": "SMOPD: Selective Token-Entropy Masking for Dirty-History Multi-Turn On-Policy Self-Distillation",
+          "url": "https://arxiv.org/abs/2608.14647"
+        },
+        {
+          "title": "Weak-to-Strong On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2607.26246"
+        },
+        {
+          "title": "The Physics of Multi-Turn Long-Horizon Planning: From Pre-training to Post-training via Single- and Multi-Teacher On-Policy Agentic Distillation",
+          "url": "https://arxiv.org/abs/2607.24720"
+        },
+        {
+          "title": "SEED: Self-Evolving On-Policy Distillation for Agentic Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2607.14777"
+        },
+        {
+          "title": "On-Policy Delta Distillation",
+          "url": "https://arxiv.org/abs/2607.15161"
+        },
+        {
+          "title": "TurnOPD: Making On-Policy Distillation Turn-Aware for Efficient Long-Horizon Agent Training",
+          "url": "https://arxiv.org/abs/2607.05804"
+        },
+        {
+          "title": "Trust Region Policy Distillation",
+          "url": "https://arxiv.org/abs/2607.04751"
+        },
+        {
+          "title": "Weak-to-Strong Generalization via Direct On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2607.05394"
+        },
+        {
+          "title": "DemoPSD: Disagreement-Modulated Policy Self-Distillation",
+          "url": "https://arxiv.org/abs/2607.02502"
+        },
+        {
+          "title": "DOPD: Dual On-policy Distillation",
+          "url": "https://arxiv.org/abs/2606.30626"
+        },
+        {
+          "title": "MOPD: Multi-Teacher On-Policy Distillation for Capability Integration in LLM Post-Training",
+          "url": "https://arxiv.org/abs/2606.30406"
+        },
+        {
+          "title": "DRIFT: Difficulty Routing Self-DIstillation with Rhythm-Gated Exploration and Success BuFfer Training",
+          "url": "https://arxiv.org/abs/2606.30345"
+        },
+        {
+          "title": "SEAD: Competence-Aware On-Policy Distillation via Entropy-Guided Supervision",
+          "url": "https://arxiv.org/abs/2606.28562"
+        },
+        {
+          "title": "ReNIO: Reweighting Negative Trajectory Importance for LLM On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2606.23104"
+        },
+        {
+          "title": "Finding the Evidence: Discovering Decision-Supporting Tokens for On-Policy Reasoning Distillation",
+          "url": "https://arxiv.org/abs/2606.22830"
+        },
+        {
+          "title": "A Formula-Driven Survey and Research Agenda for On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2606.22793"
+        },
+        {
+          "title": "Prefix-Guided On-Policy Distillation: Mining Golden Trajectories from Rollouts",
+          "url": "https://arxiv.org/abs/2606.21994"
+        },
+        {
+          "title": "PowerOPD: Stabilizing On-Policy Distillation with Bounded Power Transformation",
+          "url": "https://arxiv.org/abs/2606.17199"
+        },
+        {
+          "title": "Escaping the KL Agreement Trap in On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2606.09471"
+        },
+        {
+          "title": "OPRD: On-Policy Representation Distillation",
+          "url": "https://arxiv.org/abs/2606.06021"
+        },
+        {
+          "title": "Constitutional On-Policy Safe Distillation",
+          "url": "https://arxiv.org/abs/2606.03089"
+        },
+        {
+          "title": "Physics-Guided Policy Optimization with Self-Distillation",
+          "url": "https://arxiv.org/abs/2606.03620"
+        },
+        {
+          "title": "Filter, Then Reweight: Rethinking Optimization Granularity in On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2606.02684"
+        },
+        {
+          "title": "Trust Region On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2606.01249"
+        },
+        {
+          "title": "EST-PRM: Stress-Testing Process Reward Models Before They Become Load-Bearing",
+          "url": "https://arxiv.org/abs/2606.00437"
+        },
+        {
+          "title": "Your Teacher Can't Help You Here: Combating Supervision Fidelity Decay in On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2605.30833"
+        },
+        {
+          "title": "Counteraction-Aware Multi-Teacher On-Policy Distillation for General Capability Recovery with Domain Preservation",
+          "url": "https://arxiv.org/abs/2605.27115"
+        },
+        {
+          "title": "When Are Teacher Tokens Reliable? Position-Weighted On-Policy Self-Distillation for Reasoning",
+          "url": "https://arxiv.org/abs/2605.21606"
+        },
+        {
+          "title": "Post-Trained MoE Can Skip Half Experts via Self-Distillation",
+          "url": "https://arxiv.org/abs/2605.18643"
+        },
+        {
+          "title": "f-OPD: Stabilizing Long-Horizon On-Policy Distillation with Freshness-Aware Control",
+          "url": "https://arxiv.org/abs/2605.17862"
+        },
+        {
+          "title": "Decoupling KL and Trajectories: A Unified Perspective for SFT, DAgger, Offline RL, and OPD in LLM Distillation",
+          "url": "https://arxiv.org/abs/2605.16826"
+        },
+        {
+          "title": "Multi-Rollout On-Policy Distillation via Peer Successes and Failures",
+          "url": "https://arxiv.org/abs/2605.12652"
+        },
+        {
+          "title": "EchoDistill: Robust Large Audio Language Models via Noisy-to-Clean Self-Distillation",
+          "url": "https://arxiv.org/abs/2605.23954"
+        },
+        {
+          "title": "On-Policy Distillation with Best-of-N Teacher Rollout Selection",
+          "url": "https://arxiv.org/abs/2605.09725"
+        },
+        {
+          "title": "Training with Harnesses: On-Policy Harness Self-Distillation for Complex Reasoning",
+          "url": "https://arxiv.org/abs/2605.08741"
+        },
+        {
+          "title": "KL for a KL: On-Policy Distillation with Control Variate Baseline",
+          "url": "https://arxiv.org/abs/2605.07865"
+        },
+        {
+          "title": "Prune-OPD: Efficient and Reliable On-Policy Distillation for Long-Horizon Reasoning",
+          "url": "https://arxiv.org/abs/2605.07804"
+        },
+        {
+          "title": "SOD: Step-wise On-policy Distillation for Small Language Model Agents",
+          "url": "https://arxiv.org/abs/2605.07725"
+        },
+        {
+          "title": "Uni-OPD: Unifying On-Policy Distillation with a Dual-Perspective Recipe",
+          "url": "https://arxiv.org/abs/2605.03677"
+        },
+        {
+          "title": "TCOD: Exploring Temporal Curriculum in On-Policy Distillation for Multi-turn Autonomous Agents",
+          "url": "https://arxiv.org/abs/2604.24005"
+        },
+        {
+          "title": "Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe",
+          "url": "https://arxiv.org/abs/2604.13016"
+        },
+        {
+          "title": "SCOPE: Signal-Calibrated On-Policy Distillation Enhancement with Dual-Path Adaptive Weighting",
+          "url": "https://arxiv.org/abs/2604.10688"
+        },
+        {
+          "title": "Revisiting On-Policy Distillation: Empirical Failure Modes and Simple Fixes",
+          "url": "https://arxiv.org/abs/2603.25562"
+        },
+        {
+          "title": "Future Policy Approximation for Offline Reinforcement Learning in LLM Reasoning",
+          "url": "https://arxiv.org/abs/2509.19893"
+        },
+        {
+          "title": "EchoDistill:Alignment Noisy-to-Clean Self-Distillation for Robust Audio LLMs",
+          "url": "https://doi.org/10.48550/arXiv.2605.23954"
+        },
+        {
+          "title": "Preserving General Capabilities during Domain Specialization with Uncertainty-Calibrated MOPD",
+          "url": "https://doi.org/10.48550/arXiv.2608.26735"
+        }
+      ]
+    },
+    {
+      "cited_work": "2511.13421",
+      "index": "OpenAlex",
+      "titles": [
+        {
+          "title": "Muon in Associative Memory Learning: Training Dynamics and Scaling Laws",
+          "url": "https://doi.org/10.48550/arxiv.2602.05725"
+        },
+        {
+          "title": "Optimal Learning Rate Schedules under Functional Scaling Laws: Power Decay and Warmup-Stable-Decay",
+          "url": "https://doi.org/10.48550/arxiv.2602.06797"
+        },
+        {
+          "title": "Fast Catch-Up, Late Switching: Optimal Batch Size Scheduling via Functional Scaling Laws",
+          "url": "https://doi.org/10.48550/arxiv.2602.14208"
+        },
+        {
+          "title": "High-Dimensional Statistics: Reflections on Progress and Open Problems",
+          "url": "https://doi.org/10.48550/arxiv.2605.05076"
+        },
+        {
+          "title": "Entropy-Guided Token Dropout: Training Autoregressive Language Models with Limited Domain Data",
+          "url": "https://doi.org/10.18653/2026.emnlp-main.902"
+        },
+        {
+          "title": "Scale Dependent Data Duplication",
+          "url": "https://doi.org/10.48550/arxiv.2603.06603"
+        },
+        {
+          "title": "Scaling Laws for Precision in High-Dimensional Linear Regression",
+          "url": "https://doi.org/10.48550/arxiv.2602.19241"
+        },
+        {
+          "title": "Bridging Compute- and Data-Optimal Pretraining",
+          "url": "https://doi.org/10.48550/arxiv.2607.25271"
+        },
+        {
+          "title": "Full-Batch Gradient Descent Outperforms One-Pass SGD: Sample Complexity Separation in Single-Index Learning",
+          "url": "https://doi.org/10.48550/arxiv.2602.02431"
+        },
+        {
+          "title": "Effective Frontiers: A Unification of Neural Scaling Laws",
+          "url": "https://doi.org/10.48550/arxiv.2602.02593"
+        },
+        {
+          "title": "Less Data, Faster Training: repeating smaller datasets speeds up learning via sampling biases",
+          "url": "https://doi.org/10.48550/arxiv.2605.20314"
+        },
+        {
+          "title": "Asymmetric Scaling Laws from Sparse Features",
+          "url": "https://doi.org/10.48550/arxiv.2605.23591"
+        },
+        {
+          "title": "Scaling Domain Data Repetition in LLM Pretraining",
+          "url": "https://doi.org/10.48550/arxiv.2608.14071"
+        },
+        {
+          "title": "SGD in Multiclass Logistic Regression: Sequential Learning and Scaling Laws",
+          "url": "https://doi.org/10.48550/arxiv.2609.07868"
+        },
+        {
+          "title": "Data Schedules and Learning Rate Schedules Should Be Designed Together",
+          "url": "https://doi.org/10.48550/arxiv.2610.29348"
+        },
+        {
+          "title": "Train Smarter, Not Longer: Memorization-Guided Data Reuse for Efficient LLM Training",
+          "url": "https://doi.org/10.48550/arxiv.2607.04969"
+        },
+        {
+          "title": "Momentum in large-batch training: Polyak enlarges the critical batch size, Nesterov improves data efficiency",
+          "url": "https://doi.org/10.48550/arxiv.2609.02728"
+        },
+        {
+          "title": "What Is a Repeated Token Worth? The Scaling Geometry of Multi-Epoch Pretraining",
+          "url": "https://doi.org/10.48550/arxiv.2610.05591"
+        },
+        {
+          "title": "When and How SignSGD Outperforms SGD: A Functional Scaling Law Perspective",
+          "url": "https://doi.org/10.48550/arxiv.2611.16560"
+        },
+        {
+          "title": "PCMind-2.1-Kaiyuan-2B Technical Report",
+          "url": "https://doi.org/10.48550/arxiv.2512.07612"
+        },
+        {
+          "title": "Learning with Synthetic Data via SGD in High-Dimensional Linear Regression",
+          "url": "https://doi.org/10.48550/arxiv.2609.09572"
+        },
+        {
+          "title": "The Integration of Artificial Intelligence and Big Data: A Review of Technologies, Applications, and Challenges",
+          "url": "https://doi.org/10.70267/aitia.2026252258"
+        },
+        {
+          "title": "A Scaling Theory of Multi-Epoch Pretraining: Late-Time Overfitting and Ensembling",
+          "url": "https://doi.org/10.48550/arxiv.2611.03590"
+        }
+      ]
+    },
+    {
+      "cited_work": "2505.01618",
+      "index": "Semantic Scholar",
+      "titles": [
+        {
+          "title": "Hyperparameter Transfer For Reinforcement Learning Post-Training",
+          "url": "https://arxiv.org/abs/2612.02728"
+        },
+        {
+          "title": "Don't Forecast the Noise: Latent-Space Pretraining for Time-Series Foundation Models",
+          "url": "https://arxiv.org/abs/2611.41588"
+        },
+        {
+          "title": "Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals",
+          "url": "https://arxiv.org/abs/2611.36567"
+        },
+        {
+          "title": "$\\mathtt{DistP}$: Scaling Local-Update Training with Zero-Shot Hyperparameter Transfer",
+          "url": "https://arxiv.org/abs/2611.27808"
+        },
+        {
+          "title": "General progress substitutes for specific training data in language models",
+          "url": "https://arxiv.org/abs/2611.24844"
+        },
+        {
+          "title": "KiteNorm: Variance Regularisation for Stable and Scalable Post-LN Transformers",
+          "url": "https://arxiv.org/abs/2611.12729"
+        },
+        {
+          "title": "Tokenizer Myths and Where To Find Them",
+          "url": "https://arxiv.org/abs/2611.04215"
+        },
+        {
+          "title": "Know, then Draw: A New Learning Paradigm for Visual Generation",
+          "url": "https://arxiv.org/abs/2610.37626"
+        },
+        {
+          "title": "Rethinking LoRA Initialization for Robust Asymmetric Learning Rates",
+          "url": "https://arxiv.org/abs/2610.32142"
+        },
+        {
+          "title": "IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems",
+          "url": "https://arxiv.org/abs/2610.30949"
+        },
+        {
+          "title": "Early learning in large residual networks",
+          "url": "https://arxiv.org/abs/2610.31783"
+        },
+        {
+          "title": "Truncate or Not? A Scaling Study of Looped Transformers with Truncated Backpropagation",
+          "url": "https://arxiv.org/abs/2610.26030"
+        },
+        {
+          "title": "Mixed Precision Scaling Laws for Quantized Pretraining",
+          "url": "https://arxiv.org/abs/2610.17637"
+        },
+        {
+          "title": "On the Depth Transfer of Neural Optimizers via L-Smoothness",
+          "url": "https://arxiv.org/abs/2610.14344"
+        },
+        {
+          "title": "Fault-tolerant foundation models",
+          "url": "https://arxiv.org/abs/2610.10311"
+        },
+        {
+          "title": "A Solvable Model of Adaptive Learning Rate Rescaling: Acceleration, Stability & Scaling",
+          "url": "https://arxiv.org/abs/2610.06701"
+        },
+        {
+          "title": "How to scale your HEP ML models: A recipe for robust architecture comparisons at scale",
+          "url": "https://arxiv.org/abs/2610.06784"
+        },
+        {
+          "title": "Stable initialization without the CLT",
+          "url": "https://arxiv.org/abs/2609.30633"
+        },
+        {
+          "title": "Hyperparameter Scaling Laws Across MoE Sparsity",
+          "url": "https://arxiv.org/abs/2609.08690"
+        },
+        {
+          "title": "Don't Drop Dropout: Optimizing Layer Sparsity for Efficient LLM Training and Inference",
+          "url": "https://arxiv.org/abs/2609.05275"
+        },
+        {
+          "title": "Correlated initialization of deep residual networks",
+          "url": "https://arxiv.org/abs/2609.03589"
+        },
+        {
+          "title": "Abra: Scaling Diffusion Image Training",
+          "url": "https://arxiv.org/abs/2608.17286"
+        },
+        {
+          "title": "Small-Scale Experiments: Are We There Yet?",
+          "url": "https://arxiv.org/abs/2608.11859"
+        },
+        {
+          "title": "Chimera: Designing and Chinchilla-Scaling Hybrid Visual Diffusion Transformers",
+          "url": "https://arxiv.org/abs/2607.28611"
+        },
+        {
+          "title": "Towards joint scaling laws with optimal batch size schedules",
+          "url": "https://arxiv.org/abs/2607.27731"
+        },
+        {
+          "title": "A Defense of the Quadratic Model",
+          "url": "https://arxiv.org/abs/2607.21716"
+        },
+        {
+          "title": "Dropout and Random Gradient Masking Are Asymptotically Equivalent in Large ResNets",
+          "url": "https://arxiv.org/abs/2607.16761"
+        },
+        {
+          "title": "Transforming Rank: How Architecture Navigates the Spectral Pathologies of Depth",
+          "url": "https://arxiv.org/abs/2607.14018"
+        },
+        {
+          "title": "Requential Coding: Pushing the Limits of Model Compression with Self-Generated Training Data",
+          "url": "https://arxiv.org/abs/2607.11883"
+        },
+        {
+          "title": "Optimal Learning Rate Scaling Depends on Data in Deep Scalar Linear Networks",
+          "url": "https://arxiv.org/abs/2607.07884"
+        },
+        {
+          "title": "Efficient Long-Horizon Learning for Learned Optimization",
+          "url": "https://arxiv.org/abs/2607.06772"
+        },
+        {
+          "title": "Hyperparameter Transfer in Graph Neural Networks",
+          "url": "https://arxiv.org/abs/2607.05017"
+        },
+        {
+          "title": "On the Nonlinearity of Learning Rate Scaling for LLM Training",
+          "url": "https://arxiv.org/abs/2606.29158"
+        },
+        {
+          "title": "Improving Neural Network Training by Decoupling the Magnitude and Direction of Weight Vectors",
+          "url": "https://arxiv.org/abs/2606.25971"
+        },
+        {
+          "title": "Statistical Properties of Training & Generalization",
+          "url": "https://arxiv.org/abs/2606.20299"
+        },
+        {
+          "title": "FoMoE: Breaking the Full-Replica Barrier with a Federation of MoEs",
+          "url": "https://arxiv.org/abs/2606.19025"
+        },
+        {
+          "title": "A Training-Time Diagnostic for Generalization via the Log-Alignment Ratio",
+          "url": "https://arxiv.org/abs/2605.28975"
+        },
+        {
+          "title": "The Model Shape Behind Scaling Laws: A Gradient Superposition Perspective",
+          "url": "https://arxiv.org/abs/2605.27989"
+        },
+        {
+          "title": "MuCon: Clipped Muon Updates for LLM Training",
+          "url": "https://arxiv.org/abs/2605.26459"
+        },
+        {
+          "title": "Complete-muE: Optimal Hyperparameter Transfer and Scaling for MoE Models",
+          "url": "https://arxiv.org/abs/2605.23893"
+        },
+        {
+          "title": "One LR Doesn't Fit All: Heavy-Tail Guided Layerwise Learning Rates for LLMs",
+          "url": "https://arxiv.org/abs/2605.22297"
+        },
+        {
+          "title": "Quantifying Hyperparameter Transfer and the Importance of Embedding Layer Learning Rate",
+          "url": "https://arxiv.org/abs/2605.21486"
+        },
+        {
+          "title": "Tight Complexity of Muon under Heavy-Tailed Noise",
+          "url": "https://arxiv.org/abs/2605.18528"
+        },
+        {
+          "title": "GQA-μP: The maximal parameterization update for grouped query attention",
+          "url": "https://arxiv.org/abs/2605.15290"
+        },
+        {
+          "title": "When is Warmstarting Effective for Scaling Language Models?",
+          "url": "https://arxiv.org/abs/2605.13405"
+        },
+        {
+          "title": "Key-Value Means: Transformers with Expandable Block-Recurrent Compressed Memory",
+          "url": "https://arxiv.org/abs/2605.09877"
+        },
+        {
+          "title": "Locking Pretrained Weights via Deep Low-Rank Residual Distillation",
+          "url": "https://arxiv.org/abs/2605.10777"
+        },
+        {
+          "title": "Kinetic theory for Transformers and the lost-in-the-middle phenomenon",
+          "url": "https://arxiv.org/abs/2605.09213"
+        },
+        {
+          "title": "Sparse Layers are Critical to Scaling Looped Language Models",
+          "url": "https://arxiv.org/abs/2605.09165"
+        },
+        {
+          "title": "Predicting Large Model Test Losses with a Noisy Quadratic System",
+          "url": "https://arxiv.org/abs/2605.09154"
+        },
+        {
+          "title": "Scaling Categorical Flow Maps",
+          "url": "https://arxiv.org/abs/2605.07820"
+        },
+        {
+          "title": "The Weight Gram Matrix Captures Sequential Feature Linearization in Deep Networks",
+          "url": "https://arxiv.org/abs/2605.06258"
+        },
+        {
+          "title": "Training Neural Networks at Any Scale: An exposition",
+          "url": "https://doi.org/10.1109/MSP.2026.3667310"
+        },
+        {
+          "title": "Learning Rate Transfer in Normalized Transformers",
+          "url": "https://arxiv.org/abs/2604.27077"
+        },
+        {
+          "title": "Scaling Properties of Continuous Diffusion Spoken Language Models",
+          "url": "https://arxiv.org/abs/2604.24416"
+        },
+        {
+          "title": "There Will Be a Scientific Theory of Deep Learning",
+          "url": "https://arxiv.org/abs/2604.21691"
+        },
+        {
+          "title": "On the Role of Batch Size in Stochastic Conditional Gradient Methods",
+          "url": "https://arxiv.org/abs/2603.21191"
+        },
+        {
+          "title": "When Does Sparsity Mitigate the Curse of Depth in LLMs",
+          "url": "https://arxiv.org/abs/2603.15389"
+        },
+        {
+          "title": "The Design Space of Tri-Modal Masked Diffusion Models",
+          "url": "https://arxiv.org/abs/2602.21472"
+        },
+        {
+          "title": "Extending $\\mu$P: Spectral Conditions for Feature Learning Across Optimizers",
+          "url": "https://arxiv.org/abs/2602.20937"
+        },
+        {
+          "title": "Configuration-to-Performance Scaling Law with Neural Ansatz",
+          "url": "https://arxiv.org/abs/2602.10300"
+        },
+        {
+          "title": "On the Infinite Width and Depth Limits of Predictive Coding Networks",
+          "url": "https://arxiv.org/abs/2602.07697"
+        },
+        {
+          "title": "LoRDO: Distributed Low-Rank Optimization with Infrequent Communication",
+          "url": "https://arxiv.org/abs/2602.04396"
+        },
+        {
+          "title": "Theory of Optimal Learning Rate Schedules and Scaling Laws for a Random Feature Model",
+          "url": "https://arxiv.org/abs/2602.04774"
+        },
+        {
+          "title": "Hyperparameter Transfer with Mixture-of-Expert Layers",
+          "url": "https://arxiv.org/abs/2601.20205"
+        },
+        {
+          "title": "How to Set the Learning Rate for Large-Scale Pre-training?",
+          "url": "https://arxiv.org/abs/2601.05049"
+        },
+        {
+          "title": "Learnable Multipliers: Freeing the Scale of Language Model Matrix Layers",
+          "url": "https://arxiv.org/abs/2601.04890"
+        },
+        {
+          "title": "Learning Shrinks the Hard Tail: Training-Dependent Inference Scaling in a Solvable Linear Model",
+          "url": "https://arxiv.org/abs/2601.03764"
+        },
+        {
+          "title": "Understanding the Mechanisms of Fast Hyperparameter Transfer",
+          "url": "https://arxiv.org/abs/2512.22768"
+        },
+        {
+          "title": "Completed Hyperparameter Transfer across Modules, Width, Depth, Batch and Duration",
+          "url": "https://arxiv.org/abs/2512.22382"
+        },
+        {
+          "title": "Scaling Behavior of Discrete Diffusion Language Models",
+          "url": "https://arxiv.org/abs/2512.10858"
+        },
+        {
+          "title": "Do Depth-Grown Models Overcome the Curse of Depth? An In-Depth Analysis",
+          "url": "https://arxiv.org/abs/2512.08819"
+        },
+        {
+          "title": "Hyperparameter Transfer Enables Consistent Gains of Matrix-Preconditioned Optimizers Across Scales",
+          "url": "https://arxiv.org/abs/2512.05620"
+        },
+        {
+          "title": "On the Origin of Algorithmic Progress in AI",
+          "url": "https://arxiv.org/abs/2511.21622"
+        },
+        {
+          "title": "Controlling changes to attention logits",
+          "url": "https://arxiv.org/abs/2511.21377"
+        },
+        {
+          "title": "A Proof of Learning Rate Transfer under $\\mu$P",
+          "url": "https://arxiv.org/abs/2511.01734"
+        },
+        {
+          "title": "When Fewer Layers Break More Chains: Layer Pruning Harms Test-Time Scaling in LLMs",
+          "url": "https://arxiv.org/abs/2510.22228"
+        },
+        {
+          "title": "Weight Decay may matter more than muP for Learning Rate Transfer in Practice",
+          "url": "https://arxiv.org/abs/2510.19093"
+        },
+        {
+          "title": "Robust Layerwise Scaling Rules by Proper Weight Decay Tuning",
+          "url": "https://arxiv.org/abs/2510.15262"
+        },
+        {
+          "title": "Phase Diagram of Dropout for Two-Layer Neural Networks in the Mean-Field Regime",
+          "url": "https://arxiv.org/abs/2510.07554"
+        },
+        {
+          "title": "MT-DAO: Multi-Timescale Distributed Adaptive Optimizers with Local Updates",
+          "url": "https://arxiv.org/abs/2510.05361"
+        },
+        {
+          "title": "Optimal Scaling Needs Optimal Norm",
+          "url": "https://arxiv.org/abs/2510.03871"
+        },
+        {
+          "title": "Theory of Scaling Laws for In-Context Regression: Depth, Width, Context and Time",
+          "url": "https://arxiv.org/abs/2510.01098"
+        },
+        {
+          "title": "Scaling with Collapse: Efficient and Predictable Training of LLM Families",
+          "url": "https://arxiv.org/abs/2509.25087"
+        },
+        {
+          "title": "Predicting Training Re-evaluation Curves Enables Effective Data Curriculums for LLMs",
+          "url": "https://arxiv.org/abs/2509.25380"
+        },
+        {
+          "title": "The Hidden Width of Deep ResNets: Tight Error Bounds and Phase Diagrams",
+          "url": "https://arxiv.org/abs/2509.10167"
+        },
+        {
+          "title": "$\\mu$-Parametrization for Mixture of Experts",
+          "url": "https://arxiv.org/abs/2508.09752"
+        },
+        {
+          "title": "Scaling Collapse Reveals Universal Dynamics in Compute-Optimally Trained Neural Networks",
+          "url": "https://arxiv.org/abs/2507.02119"
+        },
+        {
+          "title": "Exact Expressive Power of Transformers with Padding",
+          "url": "https://arxiv.org/abs/2505.18948"
+        },
+        {
+          "title": "Power Lines: Scaling Laws for Weight Decay and Batch Size in LLM Pre-training",
+          "url": "https://arxiv.org/abs/2505.13738"
+        },
+        {
+          "title": "The Curse of Depth in Large Language Models",
+          "url": "https://arxiv.org/abs/2502.05795"
+        },
+        {
+          "title": "Gemstones: A Model Suite for Multi-Faceted Scaling Laws",
+          "url": "https://arxiv.org/abs/2502.06857"
+        },
+        {
+          "title": "μLO: Compute-Efficient Meta-Generalization of Learned Optimizers",
+          "url": "https://arxiv.org/abs/2406.00153"
+        },
+        {
+          "title": "How to set AdamW's weight decay as you scale model and dataset size",
+          "url": "https://arxiv.org/abs/2405.13698"
+        },
+        {
+          "title": "How to Scale Second-Order Optimization",
+          "url": "https://www.semanticscholar.org/paper/6b0ec44063dc7c812423f6ca3abb5cee777c0049"
+        },
+        {
+          "title": "GQA-µ P: T HE M AXIMAL P ARAMETERIZATION U P - DATE FOR G ROUPED Q UERY A TTENTION",
+          "url": "https://www.semanticscholar.org/paper/c21d0bfbef2c841208cdb5bba9e37a1688b65b2b"
+        },
+        {
+          "title": "Two Layer µ P Gives Mean-Field Dynamics",
+          "url": "https://www.semanticscholar.org/paper/b5928783671448e86cdbb40e1bd2b2e73b36dd14"
+        }
+      ]
+    },
+    {
+      "cited_work": "2607.15161",
+      "index": "Semantic Scholar",
+      "titles": [
+        {
+          "title": "Reconciling Conflicting Signals in LLM Post-Training",
+          "url": "https://arxiv.org/abs/2611.37385"
+        },
+        {
+          "title": "Practice Makes Fluent: Learning to Use Earlier Predictions in Looped Models",
+          "url": "https://arxiv.org/abs/2611.33722"
+        },
+        {
+          "title": "Distillation with Errors: Sparse Unbiased Backpropagation for Knowledge Distillation",
+          "url": "https://arxiv.org/abs/2611.27131"
+        },
+        {
+          "title": "Agentic On-Policy Distillation Implicitly Reshapes LLMs'ReAct Patterns",
+          "url": "https://arxiv.org/abs/2611.19244"
+        },
+        {
+          "title": "Reinforcing What the Student Has Learned: Teacher-Guided On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2611.07722"
+        },
+        {
+          "title": "OPDArena: Understanding Learning and Forgetting in On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2610.25651"
+        },
+        {
+          "title": "GR-OPD: Group-Relative Sequence Credit for On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2610.23042"
+        },
+        {
+          "title": "Waypoint-OPD: Transferring RL-Induced Policy Shifts via Gated On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2610.21601"
+        },
+        {
+          "title": "Reward-Aligned Distillation",
+          "url": "https://arxiv.org/abs/2610.14572"
+        },
+        {
+          "title": "Rethinking Relative Policy Differences Transfer of On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2610.13205"
+        },
+        {
+          "title": "On-Policy Distillation with Negative-Policy Rollouts",
+          "url": "https://arxiv.org/abs/2610.07874"
+        },
+        {
+          "title": "ResOPD: Tail Residualization for Sparse On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2610.04882"
+        },
+        {
+          "title": "LastOPD: Taming Collapse in Latent On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2609.28845"
+        },
+        {
+          "title": "Data-Free On-Policy Distillation: How Far Can We Go Without External Data?",
+          "url": "https://arxiv.org/abs/2609.14193"
+        },
+        {
+          "title": "Eliciting Weak-to-Strong Generalization with On-Policy Reverse Distillation",
+          "url": "https://arxiv.org/abs/2609.08798"
+        },
+        {
+          "title": "WDL-OPD: Weak-Driven On-Policy Distillation via Mixture-Constrained Co-Training",
+          "url": "https://arxiv.org/abs/2608.09447"
+        },
+        {
+          "title": "On-Policy Delta Distillation for Multilingual Math Reasoning",
+          "url": "https://arxiv.org/abs/2608.05802"
+        },
+        {
+          "title": "Data-free On-policy Distillation",
+          "url": "https://doi.org/10.48550/arXiv.2609.14193"
+        },
+        {
+          "title": "DOME: Drift-Adaptive On-Policy Motion Erasure in Video Diffusion Transformers",
+          "url": "https://www.semanticscholar.org/paper/f1b8a9832c33a145bc185b1f2c27bf938940359e"
+        }
+      ]
+    }
+  ]
+}

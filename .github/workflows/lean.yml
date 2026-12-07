@@ -1,0 +1,41 @@
+name: Check Lean proofs
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  proofs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      LEAN_NUM_THREADS: "2"
+    steps:
+      - name: Check out the source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up the Lean toolchain selected by this repository
+        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+        with:
+          auto-config: "false"
+          use-github-cache: "false"
+          use-mathlib-cache: "false"
+
+      - name: Fetch the pinned dependencies and Mathlib cache
+        run: |
+          lake exe cache get
+          git diff --exit-code -- lake-manifest.json
+
+      - name: Build both libraries from source
+        run: lake --wfail build Formal PaperCounterexamples
+
+      - name: Check the six results for the gate on page 4
+        run: lake env lean tools/CheckPage4.lean
+
+      - name: Check the axioms and run the numerical examples
+        run: |
+          lake env lean tools/Audit.lean
+          python3 -B -m unittest discover -s tests -q
